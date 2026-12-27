@@ -306,14 +306,14 @@ function SiteHeader() {
           <Link
             to="/"
             aria-label="Backed home"
-            className="w-fit shrink-0 rounded-sm p-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            className="w-fit max-w-full shrink-0 rounded-sm p-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
             <img
               src="/header-logo.png"
               alt="Backed"
               width={3654}
               height={1291}
-              className="h-[3.3125rem] w-auto object-contain max-[400px]:h-[2.875rem] sm:h-[4.625rem]"
+              className="h-auto w-[150px] object-contain sm:h-[4.625rem] sm:w-auto"
             />
           </Link>
           <DesktopSiteSearch />
