@@ -313,7 +313,7 @@ function SiteHeader() {
               alt="Backed"
               width={3654}
               height={1291}
-              className="h-10 w-auto object-contain sm:h-14"
+              className="h-[2.875rem] w-auto object-contain sm:h-16"
             />
           </Link>
           <DesktopSiteSearch />
