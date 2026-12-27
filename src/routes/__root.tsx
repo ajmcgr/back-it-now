@@ -301,7 +301,7 @@ function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/95 backdrop-blur-sm">
-      <div className="container-backed grid h-16 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 sm:h-[4.5rem] sm:gap-3 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
+      <div className="container-backed grid h-16 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 sm:h-[5rem] sm:gap-3 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
         <div className="flex min-w-0 items-center gap-3">
           <Link
             to="/"
@@ -313,7 +313,7 @@ function SiteHeader() {
               alt="Backed"
               width={3654}
               height={1291}
-              className="h-[2.875rem] w-auto object-contain sm:h-16"
+              className="h-[3.3125rem] w-auto object-contain max-[400px]:h-[2.875rem] sm:h-[4.625rem]"
             />
           </Link>
           <DesktopSiteSearch />
